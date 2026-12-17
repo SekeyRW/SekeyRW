@@ -120,40 +120,6 @@ A comprehensive sports facility management and online booking platform designed 
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=SekeyRW&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
-
-![](https://streak-stats.demolab.com/?user=SekeyRW&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=SekeyRW&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-![](https://github-profile-trophy.vercel.app/?username=SekeyRW&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8)
-
-</div>
-
----
-
-## 🔝 Top Contributed Repositories
-
-<div align="center">
-
-![](https://github-contributor-stats.vercel.app/api?username=SekeyRW&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
-
-</div>
-
----
-
 ## 🌐 Connect With Me
 
 [![Company Website](https://img.shields.io/badge/Clever_Kobweb-D2AF00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cleverkobweb.com)
